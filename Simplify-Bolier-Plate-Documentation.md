@@ -1,4 +1,3 @@
-# Simplify Bolier Plate Documentation
 Simplify Bolierplate created with Twitter Bootstrap and inspired by html5boliderplate for frontend development. It is template like html5boliderplate
 ## Asset description 
 * <strong>fonts</strong> Store non system font files.
