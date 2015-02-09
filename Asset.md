@@ -1,5 +1,3 @@
-Simplify Bolierplate created with Twitter Bootstrap and inspired by html5boliderplate for frontend development. It is template like html5boliderplate
-## Asset description 
 * <strong>fonts</strong> Store non system font files.
 * <strong>selection.json</strong> This Bolierplate have own customize icon set. This icon set generated with icomoon.io. For further modification and customozation this file need to be upload to icomoon.io, I give this icon set name to iconic.
 * <strong>images</strong> Store all images here
